@@ -34,7 +34,9 @@ jobs:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python3 main/scripts/clones.py stats/clones.json
 
+      # Publie aussi les chiffres lisibles quand un dépôt est illisible (le job reste en échec pour le signaler).
       - name: Publication
+        if: success() || failure()
         working-directory: stats
         run: |
           if [ -n "$(git status --porcelain)" ]; then
