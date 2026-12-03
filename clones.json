@@ -25,8 +25,15 @@
       "total": 25
     },
     "eyecontrol": {
-      "days": {},
-      "total": 0
+      "days": {
+        "2026-11-21": 2,
+        "2026-11-22": 1,
+        "2026-11-24": 1,
+        "2026-11-30": 1,
+        "2026-12-01": 2,
+        "2026-12-02": 1
+      },
+      "total": 8
     },
     "sav-service-tool": {
       "days": {
@@ -61,11 +68,11 @@
   },
   "software": {
     "canon-scan-setup": {
-      "downloads": 17,
-      "version": "1.1.0"
+      "downloads": 19,
+      "version": "1.1.1"
     },
     "edendisk": {
-      "downloads": 8,
+      "downloads": 10,
       "version": "2.0.1"
     },
     "eyecontrol": {
@@ -73,13 +80,13 @@
       "version": "0.2.0"
     },
     "sav-service-tool": {
-      "downloads": 10,
+      "downloads": 11,
       "version": "2.0.1"
     },
     "toshiba-lexmark-scan-setup": {
-      "downloads": 20,
+      "downloads": 24,
       "version": "1.1.1"
     }
   },
-  "updated": "2026-12-03T18:55:26Z"
+  "updated": "2026-12-03T19:07:49Z"
 }
