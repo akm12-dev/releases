@@ -111,7 +111,7 @@
       "version": "0.2.0"
     },
     "sav-service-tool": {
-      "downloads": 15,
+      "downloads": 16,
       "version": "2.0.1"
     },
     "toshiba-lexmark-scan-setup": {
@@ -119,5 +119,5 @@
       "version": "1.1.1"
     }
   },
-  "updated": "2026-12-19T13:22:01Z"
+  "updated": "2026-12-20T13:30:39Z"
 }
